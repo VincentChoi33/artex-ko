@@ -1,6 +1,6 @@
 # Contributing
 
-[한국어](CONTRIBUTING.md) · English
+[Korean](CONTRIBUTING.ko.md) · English
 
 Thank you for your interest in the Korean edition of ARTEX (`artex-ko`). This document
 gathers the scope, policies, and procedures you should know before you start contributing.
@@ -9,8 +9,8 @@ and [Localization policy](#localization-policy) first.
 
 - To report a bug or suggest a feature → use the [issue templates](https://github.com/jiwoochris/artex-ko/issues/new/choose).
 - If you find a translation or localization error → use the "translation/localization error" issue template.
-- If you find a security vulnerability → **do not open a public issue**; follow the procedure in [SECURITY.en.md](SECURITY.en.md).
-- Everyone who takes part must follow the [Code of Conduct (CODE_OF_CONDUCT.en.md)](CODE_OF_CONDUCT.en.md).
+- If you find a security vulnerability → **do not open a public issue**; follow the procedure in [SECURITY.en.md](SECURITY.md).
+- Everyone who takes part must follow the [Code of Conduct (CODE_OF_CONDUCT.en.md)](CODE_OF_CONDUCT.md).
 
 ---
 
@@ -204,7 +204,7 @@ docker compose up -d     # start artex + postgres → http://localhost:8787
    description, and write what you changed, why, and how you verified it. If you changed the UI,
    attach screenshots.
 5. For a user-facing change (feature, localization, documentation, detection rule, and so on),
-   add one line to the `[Unreleased]` section of the [changelog (CHANGELOG.en.md)](CHANGELOG.en.md).
+   add one line to the `[Unreleased]` section of the [changelog (CHANGELOG.en.md)](CHANGELOG.md).
    Internal refactoring or test-only changes may be omitted.
 
 ### Commit messages
@@ -218,9 +218,9 @@ and the description is written in Korean.
 Examples.
 
 ```
-feat(agent): 사용자 노출 출력을 한국어로 강제 (langDirective)
-docs: 한국어 README 작성, 원본은 README.zh.md 로 보존
-i18n(web): 대시보드 네비게이션 라벨 한국어 번역
+feat(agent): use Korean for user-facing output (langDirective)
+docs: write the Korean README and retain the original in README.zh.md
+i18n(web): translate dashboard navigation labels into Korean
 ```
 
 ---

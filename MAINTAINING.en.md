@@ -1,6 +1,6 @@
 # Upstream Sync and Preventing Translation Drift (Maintainer Guide)
 
-[한국어](MAINTAINING.md) · English
+[Korean](MAINTAINING.ko.md) · English
 
 This document lays out the procedure a **maintainer** follows to keep up with changes in the
 upstream repository [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) (currently unreachable, checked 2026-10) while maintaining the
@@ -264,7 +264,7 @@ For example, an upstream-sync commit is written like this (the description is in
 repository's actual rule).
 
 ```
-chore(upstream): 상류 d003372..b55ceb1 반영 (intercept 토큰 계량) + 신규 UI 문자열 번역
+chore(upstream): sync d003372..b55ceb1 and translate new UI labels for token metering
 ```
 
 ---
